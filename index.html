@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>KICKX Tênis — Feito para ir além</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#inicio">KICK<span>X</span></a>
+<nav class="links"><a href="#inicio">Início</a><a href="#configurador">Monte o seu</a><a href="#colecao">Coleção</a><a href="#tecnologia">Tecnologia</a><a href="#loja">Loja</a></nav>
+<button class="cartbtn" id="openCart" type="button">Carrinho<b id="cartCount">0</b></button>
+</div></header>
+
+<main id="inicio" class="hero">
+<div class="giant" aria-hidden="true">KICKX</div>
+<div class="wrap">
+<div class="hero-grid">
+<div>
+<p class="eyebrow">Nova coleção · Air Motion</p>
+<h1>Feito para<br>ir <em>além.</em></h1>
+<p class="lead">Um tênis montado diante dos seus olhos: cabedal respirável, cadarços que travam o pé e uma bolsa de ar visível que devolve energia a cada passo.</p>
+<div class="hero-cta"><a class="btn btn-volt" href="#configurador">Comprar agora</a><a class="btn btn-ghost" href="#colecao">Explorar a coleção</a></div>
+<div class="hero-stats">
+<div><b data-count="218">0</b><span>gramas</span></div>
+<div><b><span data-count="92">0</span>%</b><span>retorno de energia</span></div>
+<div><b><span data-count="38">0</span>mm</b><span>de amortecimento</span></div>
+</div>
+</div>
+<div class="shoe-stage" id="heroStage">
+<div class="shoe-card" id="heroCard"><img src="tenis-preto.jpg" alt="Tênis KICKX preto flutuando sobre fundo escuro, com detalhe dourado na sola"></div>
+<div class="chip chip-a"><small>Cabedal</small>Mesh respirável</div>
+<div class="chip chip-b"><small>Entressola</small>Bolsa de ar visível</div>
+</div>
+</div>
+<div class="benefits">
+<div class="benefit"><svg viewBox="0 0 24 24"><path d="M20 4c-6 0-12 4-13 11l-2 5 5-2C17 17 20 11 20 4Z"/><path d="M7 15C10 11 14 8 18 6"/></svg><b>Leve</b><p>Só 218 g no tamanho 40. Você esquece que está calçado.</p></div>
+<div class="benefit"><svg viewBox="0 0 24 24"><path d="M3 8h9a3 3 0 1 0-3-3"/><path d="M2 12h14a3 3 0 1 1-3 3"/><path d="M3 16h6"/></svg><b>Respirável</b><p>Mesh técnico que ventila o pé do primeiro ao último quilômetro.</p></div>
+<div class="benefit"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg><b>Amortecimento</b><p>Bolsa de ar de ponta a ponta absorve o impacto e devolve impulso.</p></div>
+<div class="benefit"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg><b>Para treinar</b><p>Corrida, academia e rua: estabilidade para todos os ritmos.</p></div>
+</div>
+</div>
+</main>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<section id="configurador"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">01 · Configurador</p><h2>Monte o <em>seu</em></h2></div>
+<p>Arraste o tênis para girar, troque a cor, escolha o tamanho e adicione ao carrinho. É o mesmo modelo da capa, do seu jeito.</p></div>
+<div class="config">
+<div class="stage reveal" id="stage">
+<span class="deg" id="degLabel">360°</span>
+<img id="stageImg" src="tenis-preto.jpg" alt="Tênis KICKX Air Motion na cor selecionada">
+<span class="hint">Arraste para girar ⟲</span>
+</div>
+<div class="panel reveal">
+<h3>KICKX Air Motion</h3>
+<p style="color:var(--mut);margin-top:.4rem" id="colorName">Cor: Preto Ônix</p>
+<p class="price"><s>R$ 899,90</s>R$ 649,90<small>ou 6x de R$ 108,32 sem juros · Pix com 10% off</small></p>
+<p class="label">Cor</p>
+<div class="swatches" id="swatches"></div>
+<p class="label">Tamanho (BR)</p>
+<div class="sizes" id="sizes"></div>
+<p class="label">Quantidade</p>
+<div class="qtyrow"><div class="qty"><button type="button" id="qMinus" aria-label="Diminuir">−</button><b id="qVal">1</b><button type="button" id="qPlus" aria-label="Aumentar">+</button></div>
+<span style="color:var(--mut);font-size:.9rem">Troca grátis em até 30 dias</span></div>
+<button class="btn btn-volt" id="addConfig" type="button">Adicionar ao carrinho</button>
+<a class="btn btn-ghost" href="#colecao" style="margin-top:.7rem">Explorar outros modelos</a>
+</div>
+</div>
+</div></section>
+
+<section id="tecnologia" style="background:#0e0e10"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">02 · Tecnologia</p><h2>Cada camada <em>importa</em></h2></div>
+<p>Toque em cada parte para ver como o Air Motion é construído — do cadarço à sola.</p></div>
+<div class="tech">
+<div class="tech-img reveal"><img id="techImg" src="tecnologia.jpg" alt="Corredor amarrando os cadarços de um tênis vermelho"></div>
+<div class="layers reveal" id="layers"></div>
+</div>
+</div></section>
+
+<section id="colecao"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">03 · Coleção</p><h2>Escolha seu <em>ritmo</em></h2></div>
+<p>Corrida, treino e casual. Toque em um modelo para ver detalhes, tamanho e preço parcelado.</p></div>
+<div class="filters" id="filters">
+<button class="filter on" data-f="todos" type="button">Todos</button>
+<button class="filter" data-f="corrida" type="button">Corrida</button>
+<button class="filter" data-f="treino" type="button">Treino</button>
+<button class="filter" data-f="casual" type="button">Casual</button>
+</div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="loja" style="background:#0e0e10"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">04 · A loja</p><h2>Prove na <em>pista</em></h2></div>
+<p>Experimente os modelos na esteira da loja, com análise de pisada gratuita.</p></div>
+<div class="store">
+<div class="store-img reveal"><img id="storeImg" src="loja.webp" alt="Parede de tênis expostos na loja KICKX"></div>
+<div class="reveal">
+<h2 style="font-size:2.4rem">KICKX Ponta Grossa</h2>
+<div class="info-list">
+<div><b>Endereço</b><p>Av. Vicente Machado, 1200 — Centro<br>Ponta Grossa · PR</p></div>
+<div><b>Horários</b><p>Segunda a sábado · 9h às 19h<br>Domingo · 10h às 16h</p></div>
+<div><b>Contato</b><p>WhatsApp (42) 99999-9999<br>@kickx.tenis</p></div>
+</div>
+<a class="btn btn-volt" href="https://www.google.com/maps/search/?api=1&query=Av.+Vicente+Machado+1200+Ponta+Grossa+PR" target="_blank" rel="noopener">Como chegar</a>
+<a class="btn btn-ghost" href="https://wa.me/5542999999999?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20t%C3%AAnis%20KICKX." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div>
+</div>
+</div></section>
+
+<div class="final"><div class="wrap reveal">
+<p class="eyebrow">Air Motion · edição limitada</p>
+<h2>Seu próximo<br>recorde <em>começa aqui</em></h2>
+<p>Frete grátis em compras acima de R$ 399, troca grátis em 30 dias e 6x sem juros no cartão.</p>
+<a class="btn btn-volt" href="#configurador">Comprar agora</a>
+</div></div>
+
+<footer><div class="wrap foot">
+<span class="logo" style="font-size:1.3rem">KICK<span>X</span></span>
+<span>Av. Vicente Machado, 1200 · Ponta Grossa · PR</span>
+<span>© 2026 KICKX Tênis</span>
+</div></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Carrinho">
+<div class="drawer-head"><h3>Seu carrinho</h3><button class="x" id="closeCart" type="button" aria-label="Fechar">✕</button></div>
+<div class="ship"><span id="shipText"></span><span class="bar"><i id="shipBar"></i></span></div>
+<div class="items" id="items"></div>
+<div class="drawer-foot">
+<div class="total"><span>Total</span><span id="total">R$ 0,00</span></div>
+<button class="btn btn-volt" id="checkout" type="button">Finalizar pelo WhatsApp</button>
+</div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+<div class="modal-box">
+<button class="x" id="closeModal" type="button" aria-label="Fechar">✕</button>
+<div class="ph"><img id="mImg" src="tenis-preto.jpg" alt="Tênis selecionado"></div>
+<div class="panel">
+<p class="eyebrow" id="mCat"></p>
+<h3 id="mName" style="margin-top:.4rem"></h3>
+<p style="color:var(--mut);line-height:1.6;margin-top:.6rem" id="mDesc"></p>
+<p class="price" id="mPrice"></p>
+<p class="label">Tamanho (BR)</p>
+<div class="sizes" id="mSizes"></div>
+<p class="label">Quantidade</p>
+<div class="qty"><button type="button" id="mqMinus" aria-label="Diminuir">−</button><b id="mqVal">1</b><button type="button" id="mqPlus" aria-label="Aumentar">+</button></div>
+<button class="btn btn-volt" id="mAdd" type="button">Adicionar ao carrinho</button>
+</div>
+</div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
